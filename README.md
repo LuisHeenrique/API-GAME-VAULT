@@ -47,4 +47,4 @@ Tema dark inspirado na Steam.
 ---
 ## 👨‍💻 Desenvolvido por
 
-Luis Henrique
+Luis Henrique / Lucas Tarachuck / João Carlos
