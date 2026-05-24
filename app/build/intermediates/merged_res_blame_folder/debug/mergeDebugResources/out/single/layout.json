@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "br.com.gamevault.app-mergeDebugResources-41:/layout/item_game.xml",
+        "source": "br.com.gamevault.app-main-44:/layout/item_game.xml"
+    },
+    {
+        "merged": "br.com.gamevault.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "br.com.gamevault.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "br.com.gamevault.app-mergeDebugResources-41:/layout/activity_detail.xml",
+        "source": "br.com.gamevault.app-main-44:/layout/activity_detail.xml"
+    }
+]

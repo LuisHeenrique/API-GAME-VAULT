@@ -1,0 +1,24 @@
+R_DEF: Internal format may change without notice
+local
+drawable counterstrike2
+drawable eafc25
+drawable gtav
+drawable hollowknight
+drawable ic_launcher_foreground
+drawable leagueoflegends
+drawable streetfighter5
+id btnAdd
+id btnDelete
+id edtCategory
+id edtDescription
+id edtSearch
+id edtTitle
+id imgGame
+id recyclerGames
+id txtCategory
+id txtDescription
+id txtLogo
+id txtTitle
+layout activity_detail
+layout activity_main
+layout item_game

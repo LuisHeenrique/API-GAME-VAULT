@@ -1,0 +1,4 @@
+br.com.gamevault.test.app-androidTest-0 C:\projetos\GameVault_Novo\app\build\generated\res\resValues\androidTest\debug
+br.com.gamevault.test.app-mergeDebugAndroidTestResources-1 C:\projetos\GameVault_Novo\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+br.com.gamevault.test.app-mergeDebugAndroidTestResources-2 C:\projetos\GameVault_Novo\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+br.com.gamevault.test.app-debugAndroidTest-3 C:\projetos\GameVault_Novo\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

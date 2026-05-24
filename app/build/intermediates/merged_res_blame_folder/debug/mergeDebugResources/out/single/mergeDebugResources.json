@@ -1,0 +1,46 @@
+[
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\drawable_streetfighter5.png.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\drawable\\streetfighter5.png"
+    },
+    {
+        "merged": "br.com.gamevault.app-debug-42:/drawable_eafc25.png.flat",
+        "source": "br.com.gamevault.app-main-44:/drawable/eafc25.png"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\drawable_hollowknight.png.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\drawable\\hollowknight.png"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\drawable_eafc26.png.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\drawable\\eafc26.png"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\layout_item_game.xml.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\layout\\item_game.xml"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\layout_activity_detail.xml.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\layout\\activity_detail.xml"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\drawable_leagueoflegends.png.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\drawable\\leagueoflegends.png"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\drawable_gtav.png.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\drawable\\gtav.png"
+    },
+    {
+        "merged": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-debug-42:\\drawable_counterstrike2.png.flat",
+        "source": "C:\\Users\\Luiz\\.gradle\\daemon\\8.7\\br.com.gamevault.app-main-44:\\drawable\\counterstrike2.png"
+    }
+]
